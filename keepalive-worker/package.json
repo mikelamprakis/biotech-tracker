@@ -9,5 +9,25 @@
   },
   "devDependencies": {
     "wrangler": "^3.80.0"
+  },
+  "overrides": {
+    "miniflare": {
+      "zod": "4.6.6",
+      "ws": "8.23.0",
+      "undici": "6.29.1"
+    },
+    "wrangler": {
+      "sharp": "0.35.5",
+      "esbuild": "0.25.0"
+    },
+    "@esbuild-plugins/node-modules-polyfill": {
+      "esbuild": "0.25.0"
+    },
+    "@esbuild-plugins/node-globals-polyfill": {
+      "esbuild": "0.25.0"
+    },
+    "undici": {
+      "@fastify/busboy": "3.2.2"
+    }
   }
 }
